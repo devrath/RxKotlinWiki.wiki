@@ -17,7 +17,7 @@
 
 </div>
 
-## What is RxKotlin?
+## `What is RxKotlin?`
 
 * **Origins of RxKotlin:** RxKotlin is derived from Rx, where Rx stands for Reactive Extensions. It is based on a set of standard principles applicable to various programming platforms. Reactive programming principles provide a standardized approach, making it easier to write and maintain code across different platforms.
 
