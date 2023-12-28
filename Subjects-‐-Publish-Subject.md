@@ -64,3 +64,6 @@ Subscriber-1:-> Complete
 Subscriber-2:-> Complete
 Subscriber-3:-> Complete
 ```
+
+## `Observation`
+Note once onComplete is added, Even if you try to emit a new event, All `onComplete` event of all the subscribers are triggered
