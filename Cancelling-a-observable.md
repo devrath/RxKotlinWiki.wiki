@@ -1,3 +1,4 @@
+**`Code`**
 ```kotlin
     private val subscriptions = CompositeDisposable()
 
@@ -27,4 +28,8 @@
         val isDisposed = subscriptions.isDisposed
         println("Subscriptions disposed: ->$isDisposed")
     }
+```
+**`Output`**
+```kotlin
+Subscriptions disposed: ->true
 ```
