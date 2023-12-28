@@ -11,6 +11,6 @@
     * [`Single Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Single-Operator)
     * [`Completable Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Completable-Operator)
     * [`Maybe Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Maybe-Operator)
-* **`Subjects`**
-  * [`Subjects ‐ What are they`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-What-are-they)
-  * [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
+  * **`Subjects`**
+    * [`Subjects ‐ What are they`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-What-are-they)
+    * [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
