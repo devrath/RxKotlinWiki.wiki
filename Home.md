@@ -5,8 +5,10 @@
   * [`Subscribing to an observable`](https://github.com/devrath/RxKotlinWiki/wiki/Subscribing-to-a-observable)
   * [`Cancelling a observable`](https://github.com/devrath/RxKotlinWiki/wiki/Cancelling-a-observable)
 * **`Operators`**
+  * [`Side effects using Do‐Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Side-effects-using-Do%E2%80%90Operator)
   * **`Create Operators`**
     * [`Create Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Create-Operator)
     * [`Single Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Single-Operator)
     * [`Completable Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Completable-Operator)
     * [`Maybe Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Maybe-Operator)
+  
