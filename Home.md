@@ -6,6 +6,6 @@
   * [`Cancelling a observable`](https://github.com/devrath/RxKotlinWiki/wiki/Cancelling-a-observable)
 * **`Operators`**
   * **`Create Operators`**
-    * [`Create Operator`](https://github.com/devrath/RxKotlinWiki/wiki/CreateObservable)
-    * [`Single Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Single-Observable-Demo)
-    * [`Maybe Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Maybe-Observable-Demo)
+    * [`Create Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Create-Operator)
+    * [`Single Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Single-Operator)
+    * [`Completable Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Completable-Operator)
