@@ -1,8 +1,8 @@
 ## `Observation`
-* Side effects are something that helps us to to perform bettion each of the operators are invoked
+* Side effects are something that helps us to perform some action between operations.
 * They do not affect the emission itself
 
-* **`Code`**
+#### **`Code`**
 ```kotlin
     private val subscriptions = CompositeDisposable()
 
