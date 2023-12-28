@@ -8,4 +8,4 @@
   * **`Create Operators`**
     * [`Create Observable`](https://github.com/devrath/RxKotlinWiki/wiki/CreateObservable)
     * [`Single Observable`](https://github.com/devrath/RxKotlinWiki/wiki/Single-Observable-Demo)
-    * [`Completable Observable Demo`](https://github.com/devrath/RxKotlinWiki/wiki/Completable-Observable-Demo)
+    * [`Maybe Observable`](https://github.com/devrath/RxKotlinWiki/wiki/Maybe-Observable-Demo)
