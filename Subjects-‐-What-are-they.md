@@ -4,6 +4,6 @@
 The subject is a `yin/yang` combination of observable and observer.
 
 ## `Types of subjects`
-* #### [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-What-are-they#publish-subject-1)
+* #### [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
 * #### `Behaviour Subject`
 * #### `Replay Subject`
