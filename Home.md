@@ -13,4 +13,4 @@
     * [`Maybe Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Maybe-Operator)
 * **`Subjects`**
   * [`Subjects ‐ What are they`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-What-are-they)
-  * [`Subjects ‐ Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
+  * [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
