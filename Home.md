@@ -14,3 +14,4 @@
     * **`Subjects`**
       * [`Subjects ‐ What are they`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-What-are-they)
       * [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
+      * [`Behaviour Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Behaviour-Subject)
