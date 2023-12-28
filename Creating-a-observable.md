@@ -1,7 +1,4 @@
 ```kotlin
-@HiltViewModel
-class CreatingObservableDemoVm @Inject constructor( ) : ViewModel() {
-
     /**
      * Here it emits one emission from the observable with just one element
      */
@@ -29,6 +26,4 @@ class CreatingObservableDemoVm @Inject constructor( ) : ViewModel() {
     fun listToObservable() {
         val observableMovieList = listOf( episodeI, episodeII, episodeIII ).toObservable()
     }
-
-}
 ```
