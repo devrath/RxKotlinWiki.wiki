@@ -6,4 +6,4 @@
   * [`Cancelling a observable`](https://github.com/devrath/RxKotlinWiki/wiki/Cancelling-a-observable)
 * **`Context specific observables`**
   * [`CreateObservable`](https://github.com/devrath/RxKotlinWiki/wiki/CreateObservable)
-  * [Single Observable Demo](https://github.com/devrath/RxKotlinWiki/wiki/Single-Observable-Demo)
+  * [`Single Observable Demo`](https://github.com/devrath/RxKotlinWiki/wiki/Single-Observable-Demo)
