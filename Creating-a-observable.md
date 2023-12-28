@@ -1,3 +1,4 @@
+```kotlin
 @HiltViewModel
 class CreatingObservableDemoVm @Inject constructor( ) : ViewModel() {
 
@@ -30,3 +31,4 @@ class CreatingObservableDemoVm @Inject constructor( ) : ViewModel() {
     }
 
 }
+```
