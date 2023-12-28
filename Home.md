@@ -9,3 +9,4 @@
     * [`Create Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Create-Operator)
     * [`Single Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Single-Operator)
     * [`Completable Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Completable-Operator)
+    * [`Maybe Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Maybe-Operator)
