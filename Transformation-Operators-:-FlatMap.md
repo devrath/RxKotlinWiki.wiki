@@ -1,6 +1,6 @@
 <div align="center">
 
-![image-1571852954951-059e4f3f08d07fd3640967c105cce5c7](https://github.com/devrath/RxKotlinWiki/assets/1456191/c83ed0fc-0e4a-440c-8500-5c746589456a)
+<img width="790" alt="Screenshot 2023-12-29 at 5 54 26 PM" src="https://github.com/devrath/RxKotlinWiki/assets/1456191/d0aa28b1-9248-4e9c-b97c-ab80c1cbd31d">
 
 </div>
 
