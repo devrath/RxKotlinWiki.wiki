@@ -22,3 +22,4 @@
     * [`Element At`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-Element-At)
     * [`Filter`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-Filter)
     * [`DistinctUntilChanged`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-DistinctUntilChanged)
+    * [`TakeUntil`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-TakeUntil)
