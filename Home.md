@@ -30,3 +30,4 @@
   * **`Combining Operators`**
     * [`Concat`](https://github.com/devrath/RxKotlinWiki/wiki/Combining-Operators-:-Concat)
     * [`Merge`](https://github.com/devrath/RxKotlinWiki/wiki/Combining-Operators-:-Merge)
+    * [`Zip`](https://github.com/devrath/RxKotlinWiki/wiki/Combining-Operators-:-Zip)
