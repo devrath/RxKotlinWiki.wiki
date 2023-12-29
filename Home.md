@@ -1,5 +1,6 @@
 ## `Fundamentals`
 * [`Exploring RxKotlin`](https://github.com/devrath/RxKotlinWiki/wiki/Exploring-RxKotlin)
+* [`Create Simple observable`](https://github.com/devrath/RxKotlinWiki/wiki/Create-Simple-observable)
 * **`Basic handling of observables`**
   * [`Creating a observable`](https://github.com/devrath/RxKotlinWiki/wiki/Creating-a-observable)
   * [`Subscribing to an observable`](https://github.com/devrath/RxKotlinWiki/wiki/Subscribing-to-a-observable)
