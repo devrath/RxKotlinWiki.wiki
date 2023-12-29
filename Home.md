@@ -29,3 +29,4 @@
     * [`FlatMap`](https://github.com/devrath/RxKotlinWiki/wiki/Transformation-Operators-:-FlatMap)
   * **`Combining Operators`**
     * [`Concat`](https://github.com/devrath/RxKotlinWiki/wiki/Combining-Operators-:-Concat)
+    * [`Merge`](https://github.com/devrath/RxKotlinWiki/wiki/Combining-Operators-:-Merge)
