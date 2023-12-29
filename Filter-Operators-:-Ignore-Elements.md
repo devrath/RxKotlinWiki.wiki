@@ -12,7 +12,7 @@
     // Create the observable
     private val ignoreElementsPublishSubject = PublishSubject.create<String>()
 
-    // Create the observable
+    // Create the observer
     private fun subscribeIgnoreElementsPublishSubject(){
         ignoreElementsPublishSubject.ignoreElements().subscribeBy(
             onError = { println("Error Triggered") },
