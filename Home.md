@@ -13,6 +13,7 @@
     * [`Maybe Operator`](https://github.com/devrath/RxKotlinWiki/wiki/Maybe-Operator)
     * **`Subjects`**
       * [`Subjects ‐ What are they`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-What-are-they)
+      * [`Difference between Subject and Observable`](https://github.com/devrath/RxKotlinWiki/wiki/Difference-between-Subject-and-Observable)
       * [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
       * [`Behaviour Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Behaviour-Subject)
       * [`Replay Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Replay-Subject)
