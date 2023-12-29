@@ -26,3 +26,4 @@
     * [`TakeUntil`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-TakeUntil)
   * **`Transforming Operators`**
     * [`Map`](https://github.com/devrath/RxKotlinWiki/wiki/Transformation-Operators-:-Map)
+    * [`FlatMap`](https://github.com/devrath/RxKotlinWiki/wiki/Transformation-Operators-:-FlatMap)
