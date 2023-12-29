@@ -24,4 +24,4 @@
     * [`DistinctUntilChanged`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-DistinctUntilChanged)
     * [`TakeUntil`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-TakeUntil)
   * **`Transforming Operators`**
-    * [``]()
+    * [`Map`](https://github.com/devrath/RxKotlinWiki/wiki/Transformation-Operators-:-Map)
