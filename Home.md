@@ -16,3 +16,5 @@
       * [`Publish Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Publish-Subject)
       * [`Behaviour Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Behaviour-Subject)
       * [`Replay Subject`](https://github.com/devrath/RxKotlinWiki/wiki/Subjects-%E2%80%90-Replay-Subject)
+  * **`Filter Operators`**
+    * [`Ignore Elements`](https://github.com/devrath/RxKotlinWiki/wiki/Filter-Operators-:-Ignore-Elements)
