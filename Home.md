@@ -1,5 +1,6 @@
 ## `Fundamentals`
 * [`Exploring RxKotlin`](https://github.com/devrath/RxKotlinWiki/wiki/Exploring-RxKotlin)
+* [`What are hot and cold observables?`](https://github.com/devrath/RxKotlinWiki/wiki/What-are-hot-and-cold-observables)
 * **`Basic handling of observables`**
   * [`Creating a observable using operator`](https://github.com/devrath/RxKotlinWiki/wiki/Creating-a-observable-using-a-operator)
   * [`Create Simple observable`](https://github.com/devrath/RxKotlinWiki/wiki/Create-Simple-observable)
